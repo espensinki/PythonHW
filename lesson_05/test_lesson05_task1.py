@@ -10,10 +10,8 @@ def test_navigation():
     driver.get(base_url)
 
     driver.find_element(By.LINK_TEXT, "HTML Form").click()
-    sleep(2)
     assert driver.current_url.endswith("/forms/post")
 
     driver.back()
-    sleep(2)
     assert driver.current_url == base_url
     driver.quit()
